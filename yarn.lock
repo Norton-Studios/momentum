@@ -2132,21 +2132,21 @@ __metadata:
   linkType: hard
 
 "@tanstack/react-virtual@npm:^3.13.12":
-  version: 3.14.34
-  resolution: "@tanstack/react-virtual@npm:3.14.34"
+  version: 3.15.0
+  resolution: "@tanstack/react-virtual@npm:3.15.0"
   dependencies:
-    "@tanstack/virtual-core": "npm:3.20.0"
+    "@tanstack/virtual-core": "npm:3.21.0"
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/14af9083b081b98486ee846bfe7220fb3dfb57881f099a40a41a84be832704add9eb4cc6f4204b3a65756186d279b454bfabff2ff3a3156169ed02300f61491c
+  checksum: 10c0/f1c28f5bd66d3dc3644cb582dde27715c762c8827e5030a18c3bbdc00de6aa71b8de9fd48fef2c3e71a7b71f842f0ab5a199249a9df747a95cb60c21d14e8160
   languageName: node
   linkType: hard
 
-"@tanstack/virtual-core@npm:3.20.0":
-  version: 3.20.0
-  resolution: "@tanstack/virtual-core@npm:3.20.0"
-  checksum: 10c0/bd541f12df51edf9a664e566211a8a71bbb047a74d8959f39f27fd786398e3f422110f551a126694893a42f38fd59345a27ad5972bf5949bd213a7486d906226
+"@tanstack/virtual-core@npm:3.21.0":
+  version: 3.21.0
+  resolution: "@tanstack/virtual-core@npm:3.21.0"
+  checksum: 10c0/d6ca96ed912824d2bc94f04aa67dd900cb422d747e47e2f0d1440a5ff232380c80509683587fdc538cba6939fd1b24c354684162d2b1044bf89196f0ddeca223
   languageName: node
   linkType: hard
 
