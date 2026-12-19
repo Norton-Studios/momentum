@@ -1039,13 +1039,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mjackson/node-fetch-server@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@mjackson/node-fetch-server@npm:0.2.0"
-  checksum: 10c0/f22eb4cd50801f07eb187df666d0987a7bd5662caaf005faf62e035e00d7b92d6236852f69e9331dabe7737c0f69eabe967ef2d695f3d2e844d439f4489d6f36
-  languageName: node
-  linkType: hard
-
 "@napi-rs/wasm-runtime@npm:^1.2.2":
   version: 1.2.7
   resolution: "@napi-rs/wasm-runtime@npm:1.2.7"
@@ -1541,9 +1534,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-router/dev@npm:7.18.7":
-  version: 7.18.7
-  resolution: "@react-router/dev@npm:7.18.7"
+"@react-router/dev@npm:7.18.8":
+  version: 7.18.8
+  resolution: "@react-router/dev@npm:7.18.8"
   dependencies:
     "@babel/core": "npm:^7.27.7"
     "@babel/generator": "npm:^7.27.5"
@@ -1552,8 +1545,7 @@ __metadata:
     "@babel/preset-typescript": "npm:^7.27.1"
     "@babel/traverse": "npm:^7.27.7"
     "@babel/types": "npm:^7.27.7"
-    "@react-router/node": "npm:7.18.7"
-    "@remix-run/node-fetch-server": "npm:^0.13.0"
+    "@react-router/node": "npm:7.18.8"
     arg: "npm:^5.0.1"
     babel-dead-code-elimination: "npm:^1.0.6"
     chokidar: "npm:^4.0.0"
@@ -1574,9 +1566,9 @@ __metadata:
     valibot: "npm:^1.2.0"
     vite-node: "npm:^3.2.2"
   peerDependencies:
-    "@react-router/serve": ^7.18.7
+    "@react-router/serve": ^7.18.8
     "@vitejs/plugin-rsc": ~0.5.21
-    react-router: ^7.18.7
+    react-router: ^7.18.8
     react-server-dom-webpack: ^19.2.3
     typescript: ^5.1.0 || ^6.0.0
     vite: ^5.1.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -1594,58 +1586,55 @@ __metadata:
       optional: true
   bin:
     react-router: bin.js
-  checksum: 10c0/80166fc3d634f91ca1bc5b4e259aa0b049795a3236f36f5083756802b96590da0a7c199428f3afd0a095fb47c63438da190053307a449f1b8899d843ef41b0a0
+  checksum: 10c0/50d7a6b7458e24d264ec1b315314316529da00d2cf09800b5c15ded4e5d927fb4c426a35ca2c4d36305a32a85c5a8f3c022f3e437530fff2b745500cd2536255
   languageName: node
   linkType: hard
 
-"@react-router/express@npm:7.18.7":
-  version: 7.18.7
-  resolution: "@react-router/express@npm:7.18.7"
+"@react-router/express@npm:7.18.8":
+  version: 7.18.8
+  resolution: "@react-router/express@npm:7.18.8"
   dependencies:
-    "@react-router/node": "npm:7.18.7"
+    "@react-router/node": "npm:7.18.8"
   peerDependencies:
     express: ^4.17.1 || ^5
-    react-router: 7.18.7
+    react-router: 7.18.8
     typescript: ^5.1.0 || ^6.0.0
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/73f8ad256837b86fd8d235099474bc11e4ff90cda3d6e3ccdecf7670f4890cbb353b7cbba7fdc884fa4b92c58a09b240cf82a2c3f96004eaa9573086697fab89
+  checksum: 10c0/af3abb606312c5a7596e32ae9e4dd725b086bdec10b6faa939138297532460b925cba9da94a1a023924cfb9a82462750b80fab8e47a3652c84e3094a1a62ba2f
   languageName: node
   linkType: hard
 
-"@react-router/node@npm:7.18.7":
-  version: 7.18.7
-  resolution: "@react-router/node@npm:7.18.7"
-  dependencies:
-    "@mjackson/node-fetch-server": "npm:^0.2.0"
+"@react-router/node@npm:7.18.8":
+  version: 7.18.8
+  resolution: "@react-router/node@npm:7.18.8"
   peerDependencies:
-    react-router: 7.18.7
+    react-router: 7.18.8
     typescript: ^5.1.0 || ^6.0.0
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/ee82f85501b44b6b7e197f9bf23f760102329fde992c5c9814d81f6d223c21d5ac5c6d5d3841295a5e4f0030b0cf292bb45f8948a9ead95d3b92ad1d47515a0d
+  checksum: 10c0/efccd6ee2f811a049136f4aba7fa0cf7404f80a92281d7d63964e51783a68fa3368416bf53adf022093a097484a5f46107ef6f19b92179628fc3728c588b0dc9
   languageName: node
   linkType: hard
 
-"@react-router/serve@npm:7.18.7":
-  version: 7.18.7
-  resolution: "@react-router/serve@npm:7.18.7"
+"@react-router/serve@npm:7.18.8":
+  version: 7.18.8
+  resolution: "@react-router/serve@npm:7.18.8"
   dependencies:
-    "@mjackson/node-fetch-server": "npm:^0.2.0"
-    "@react-router/express": "npm:7.18.7"
-    "@react-router/node": "npm:7.18.7"
+    "@react-router/express": "npm:7.18.8"
+    "@react-router/node": "npm:7.18.8"
     compression: "npm:^1.8.1"
     express: "npm:^4.19.2"
     get-port: "npm:5.1.1"
     morgan: "npm:^1.10.1"
     source-map-support: "npm:^0.5.21"
   peerDependencies:
-    react-router: 7.18.7
+    react-router: 7.18.8
   bin:
     react-router-serve: bin.js
-  checksum: 10c0/8a0493fe87213dfc00ff7faa339727b88d2498a99af621db48fd70a227d031e6f1c3ccf2888838cbcaa90d67cbc08b045098f89fa426b634b62415e1f53d3cdf
+  checksum: 10c0/7f771e12f526273d68a4492d226efa0e43f3a750737ffd4e19d9c1a8c2811e03982900fffeff2300fc88466265dd302f988d91f8c4b9571eedb4098ae5e83432
   languageName: node
   linkType: hard
 
@@ -1668,13 +1657,6 @@ __metadata:
     react-redux:
       optional: true
   checksum: 10c0/4d388b96dc4b12a577af23607c252b3647c1b3b5136dbb0212e1dbbef9bb309e93d3ba6a95795ee165e87e4286453025cd67a98b5b3bb6d244b93ea487dd1ac0
-  languageName: node
-  linkType: hard
-
-"@remix-run/node-fetch-server@npm:^0.13.0":
-  version: 0.13.0
-  resolution: "@remix-run/node-fetch-server@npm:0.13.0"
-  checksum: 10c0/ad490eb8173d019afcbbce24f694c9a170a658aacf5d073bb45c7cc3d1665e5e4191bf40dcd9f0cf8803f0441a9ef0b09776d5facc00080eddc331426eaca6a7
   languageName: node
   linkType: hard
 
@@ -4999,9 +4981,9 @@ __metadata:
     "@playwright/test": "npm:1.66.1"
     "@prisma/adapter-pg": "npm:7.10.1"
     "@prisma/client": "npm:7.10.1"
-    "@react-router/dev": "npm:7.18.7"
-    "@react-router/node": "npm:7.18.7"
-    "@react-router/serve": "npm:7.18.7"
+    "@react-router/dev": "npm:7.18.8"
+    "@react-router/node": "npm:7.18.8"
+    "@react-router/serve": "npm:7.18.8"
     "@tailwindcss/vite": "npm:4.3.5"
     "@tanstack/react-virtual": "npm:^3.13.12"
     "@testing-library/dom": "npm:^10.4.1"
@@ -5026,7 +5008,7 @@ __metadata:
     prisma: "npm:7.10.1"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
-    react-router: "npm:7.18.7"
+    react-router: "npm:7.18.8"
     recharts: "npm:3.11.3"
     tailwindcss: "npm:4.3.5"
     tsx: "npm:4.23.16"
@@ -5836,9 +5818,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:7.18.7":
-  version: 7.18.7
-  resolution: "react-router@npm:7.18.7"
+"react-router@npm:7.18.8":
+  version: 7.18.8
+  resolution: "react-router@npm:7.18.8"
   dependencies:
     cookie: "npm:^1.0.1"
     set-cookie-parser: "npm:^2.6.0"
@@ -5851,7 +5833,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10c0/6c7010ae75e15d55c663921f7e7083ec2bbb4859d70158f11e24f28f97132317abf9aaa4a2545b34da35623ee26a67f0367016c1d10a9c261f5c7ae518e352d0
+  checksum: 10c0/1d376955beb462696f73caff9d248459b0176cbe9c8d47f391400d322450f2ef576885a7c289141294b38138430c23045d76ad193481641237101f688ee9da94
   languageName: node
   linkType: hard
 
