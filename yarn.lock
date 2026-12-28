@@ -4466,10 +4466,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"isbot@npm:5.2.6":
-  version: 5.2.6
-  resolution: "isbot@npm:5.2.6"
-  checksum: 10c0/69a3fc797328691f5e5477d110b9333a7fdc1da5e700282d50d12f20fce52ecd6c218e4679fbb36ad48c155d4df46ef541b1db1398f1c1dcffa7d5711446c5ee
+"isbot@npm:5.2.10":
+  version: 5.2.10
+  resolution: "isbot@npm:5.2.10"
+  checksum: 10c0/4b2f9122ec01348af85a4c87a36d15e73621b5216375e3d8b917c718d5558cb9a46707662d2d9e6e6311bde2117e6b281bd9acb1150b82e6ae66efced2f0ef48
   languageName: node
   linkType: hard
 
@@ -5006,7 +5006,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:5.1.2"
     bcrypt: "npm:^6.0.0"
     dotenv: "npm:^18.0.0"
-    isbot: "npm:5.2.6"
+    isbot: "npm:5.2.10"
     jsdom: "npm:^31.0.0"
     node-cron: "npm:4.6.2"
     npm-run-all2: "npm:^9.0.0"
